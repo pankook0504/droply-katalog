@@ -8,7 +8,7 @@ Der deutsche doTERRA-Katalog (Vorlage von droply-dev, Stand 08.10.2026) plus Öl
 
 | Kennung | Produkt | Größe | EK | VK | Hinweis |
 |---|---|---|---|---|---|
-| b27 | Birch (USA) | 5 ml (~80 Tropfen) | 28,71 € | 38,28 € | US-Preis 33 $ / 44 $, umgerechnet mit 0,87 €/$; PV 0 (US-Kauf) |
+| b27 | Birch / Birke (USA) | 5 ml (~80 Tropfen) | 28,71 € | 38,28 € | US-Preis 33 $ / 44 $, umgerechnet mit 0,87 €/$; PV 0 (US-Kauf) |
 
 Rohdaten-Link für die App:
 
